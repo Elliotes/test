@@ -1,1 +1,1 @@
-Please reconnect GitHub and fetch the latest commits.
+Please disconnect GitHub and fetch the latest commits.
